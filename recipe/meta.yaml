@@ -3,7 +3,7 @@
 
 package:
   name: r-vgam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 87820cf3141ecb5d16e1f9b16df6fa97358abcb9df063fd4673ab33c6983248f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
